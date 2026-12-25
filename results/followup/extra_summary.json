@@ -1,0 +1,226 @@
+{
+ "hypotheses": {
+  "E1": {
+   "parts": [
+    [
+     "DDColor 0.55 - gray, new FSA/OWI, pan",
+     [
+      -0.050873152193502975,
+      -0.06346711520120511,
+      -0.03894707460147121
+     ]
+    ]
+   ],
+   "passed": true,
+   "status": "confirmed"
+  },
+  "E2": {
+   "parts": [
+    [
+     "DDColor 0.55 - as output, new FSA/OWI, pan",
+     [
+      -0.045486759816287005,
+      -0.05424455607069567,
+      -0.03705790247352648
+     ]
+    ]
+   ],
+   "passed": true,
+   "status": "confirmed"
+  },
+  "E3": {
+   "parts": [
+    [
+     "FLUX.2 0.35 - gray, fsa_new, pan",
+     [
+      -0.04717497579323635,
+      -0.05977396548394302,
+      -0.03500656890905034
+     ]
+    ],
+    [
+     "FLUX.2 0.35 - gray, prok_cal, pan",
+     [
+      -0.08059715653357447,
+      -0.09971315582344543,
+      -0.06303048551402264
+     ]
+    ]
+   ],
+   "passed": true,
+   "status": "confirmed"
+  },
+  "E4": {
+   "parts": [
+    [
+     "DDColor 0.55 - gray, new FSA/OWI, blue",
+     [
+      -0.03523270091000741,
+      -0.047509882081048976,
+      -0.023477997058562627
+     ]
+    ],
+    [
+     "FLUX.2 0.35 - gray, fsa_new, blue",
+     [
+      -0.04666833509106048,
+      -0.05863166044987624,
+      -0.03521327624461279
+     ]
+    ],
+    [
+     "FLUX.2 0.35 - gray, prok_cal, blue",
+     [
+      -0.06706471963495504,
+      -0.08507006587652527,
+      -0.05109634252053721
+     ]
+    ]
+   ],
+   "passed": true,
+   "status": "confirmed"
+  },
+  "E5": {
+   "parts": [
+    [
+     "DDColor adaptive - 0.55, new FSA/OWI, pan",
+     [
+      -0.005539831178524009,
+      -0.007740363787368291,
+      -0.0033703554233408825
+     ]
+    ]
+   ],
+   "passed": true,
+   "status": "confirmed"
+  }
+ },
+ "strengths": {
+  "ddc": 0.55,
+  "cic": 0.55,
+  "sig": 0.75,
+  "deo": 0.7,
+  "sd": 0.1,
+  "flux": 0.35
+ },
+ "counts": {
+  "prok_test": 480,
+  "prok_cal": 305,
+  "fsa_main": 500,
+  "coco_cal": 1000,
+  "coco_test": 1000,
+  "fsa_new": 347
+ },
+ "groups": {
+  "prok_test": 56,
+  "prok_cal": 39,
+  "fsa_main": 82,
+  "coco_cal": 1000,
+  "coco_test": 1000,
+  "fsa_new": 81
+ },
+ "modern": 10000,
+ "flux_structure": {
+  "fsa_new|pan": [
+   0.8574265241622925,
+   0.11866272240877151
+  ],
+  "fsa_new|ortho": [
+   0.8514449596405029,
+   0.12596964836120605
+  ],
+  "fsa_new|blue": [
+   0.8232442736625671,
+   0.1353604942560196
+  ],
+  "fsa_new|pan|seed2": [
+   0.846665620803833,
+   0.11685062944889069
+  ],
+  "fsa_new|pan|plain": [
+   0.8397194147109985,
+   0.1191849336028099
+  ],
+  "fsa_new|pan|muted": [
+   0.8621001839637756,
+   0.10326433926820755
+  ],
+  "fsa_new|pan|fsa1940": [
+   0.854139506816864,
+   0.12034022063016891
+  ],
+  "fsa_new|age2": [
+   0.6814349293708801,
+   0.33023229241371155
+  ],
+  "prok_cal|pan": [
+   0.9458401799201965,
+   0.08555024117231369
+  ],
+  "prok_cal|ortho": [
+   0.9391639232635498,
+   0.09122221171855927
+  ],
+  "prok_cal|blue": [
+   0.9199174642562866,
+   0.10086552053689957
+  ],
+  "prok_cal|pan|seed2": [
+   0.9435107111930847,
+   0.0860571637749672
+  ],
+  "prok_cal|pan|plain": [
+   0.9366660714149475,
+   0.08618343621492386
+  ],
+  "prok_cal|pan|muted": [
+   0.9526054263114929,
+   0.0647372156381607
+  ],
+  "prok_cal|pan|fsa1940": [
+   0.945101261138916,
+   0.08814668655395508
+  ]
+ },
+ "analysis_runs": 1,
+ "config": {
+  "version": "1.0",
+  "seed": 20270203,
+  "strength": {
+   "ddc": 0.55,
+   "cic": 0.55,
+   "flux": 0.35
+  },
+  "adaptive_ddc": {
+   "edges": [
+    0.01,
+    0.03,
+    0.08,
+    0.16,
+    0.3
+   ],
+   "strength": [
+    0.743,
+    0.645,
+    0.594,
+    0.541,
+    0.481,
+    0.322
+   ]
+  },
+  "strength_source": "Lowest share of wrong pixels over the three films, both collections with equal weight: 480 Prokudin-Gorskii test photos and 500 FSA/OWI photos of the main study (64 x 64 maps, 2026-12-25). Not changed after that.",
+  "n_fsa_min": 120,
+  "n_modern": 10000,
+  "modern_sizes": [
+   1000,
+   3000,
+   11000
+  ],
+  "bootstrap": 10000,
+  "flux_extra": {
+   "plain": "Colorize this black and white photograph with natural, realistic colors. Keep everything else unchanged.",
+   "muted": "Colorize this black and white photograph with muted, slightly desaturated natural colors. Keep everything else unchanged.",
+   "fsa1940": "Restore the original colors of this historical photograph from around 1940. Keep the composition and all details unchanged."
+  }
+ }
+}

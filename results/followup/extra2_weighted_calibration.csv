@@ -1,0 +1,121 @@
+test,film,calibrated_on,n,effective_n,area,wrong,wrong_lo,wrong_hi
+Prokudin-Gorskii,pan,"period photos, t bound",305,305,0.451745436746556,0.07679667246959063,0.06733516485183955,0.0869533461617722
+Prokudin-Gorskii,pan,"period photos, betting bound",305,305,0.37250440509718513,0.0630177087787249,0.053885914904113985,0.07303953202779961
+Prokudin-Gorskii,pan,"modern photos, no weights, t bound",1000,1000,0.9202329855501499,0.142674785488758,0.13117257217159778,0.1547638046622358
+Prokudin-Gorskii,pan,"modern photos, no weights, betting bound",1000,1000,0.911736038870805,0.14115966785596668,0.12967762627169843,0.15323820495580112
+Prokudin-Gorskii,pan,"modern photos, logistic weights, clipped at 10, t bound",1000,200,0.998349148481368,0.16575844248759675,0.15359554496036387,0.17830814830495328
+Prokudin-Gorskii,pan,"modern photos, logistic weights, clipped at 10, betting bound",1000,200,0.9800127165129481,0.15795832290668443,0.14616152906718005,0.17021697675712855
+Prokudin-Gorskii,pan,"modern photos, KMM weights, t bound",1000,47,0.998349148481368,0.16575844248759675,0.15359554496036387,0.17830814830495328
+Prokudin-Gorskii,pan,"modern photos, KMM weights, betting bound",1000,47,0.0,nan,nan,nan
+Prokudin-Gorskii,pan,"modern photos, no weights, t bound",3000,3000,0.9281970298045249,0.14425573175570292,0.13271649561393553,0.15634382920434395
+Prokudin-Gorskii,pan,"modern photos, no weights, betting bound",3000,3000,0.9202329855501499,0.142674785488758,0.13117257217159778,0.1547638046622358
+Prokudin-Gorskii,pan,"modern photos, logistic weights, clipped at 10, t bound",3000,634,0.998349148481368,0.16575844248759675,0.15359554496036387,0.17830814830495328
+Prokudin-Gorskii,pan,"modern photos, logistic weights, clipped at 10, betting bound",3000,634,0.998349148481368,0.16575844248759675,0.15359554496036387,0.17830814830495328
+Prokudin-Gorskii,pan,"modern photos, KMM weights, t bound",3000,109,0.998349148481368,0.16575844248759675,0.15359554496036387,0.17830814830495328
+Prokudin-Gorskii,pan,"modern photos, KMM weights, betting bound",3000,109,0.0,nan,nan,nan
+Prokudin-Gorskii,pan,"modern photos, no weights, t bound",11000,11000,0.9357430607053153,0.14585797157538713,0.13427491854752968,0.15791128479481029
+Prokudin-Gorskii,pan,"modern photos, no weights, betting bound",11000,11000,0.9357430607053153,0.14585797157538713,0.13427491854752968,0.15791128479481029
+Prokudin-Gorskii,pan,"modern photos, logistic weights, clipped at 10, t bound",11000,2262,0.998349148481368,0.16575844248759675,0.15359554496036387,0.17830814830495328
+Prokudin-Gorskii,pan,"modern photos, logistic weights, clipped at 10, betting bound",11000,2262,0.998349148481368,0.16575844248759675,0.15359554496036387,0.17830814830495328
+Prokudin-Gorskii,pan,"modern photos, KMM weights, t bound",11000,358,0.998349148481368,0.16575844248759675,0.15359554496036387,0.17830814830495328
+Prokudin-Gorskii,pan,"modern photos, KMM weights, betting bound",11000,358,0.9800127165129481,0.15795832290668443,0.14616152906718005,0.17021697675712855
+FSA/OWI,pan,"period photos, t bound",500,500,0.9957339088836221,0.07727782644318165,0.0683172746785161,0.08665994064672657
+FSA/OWI,pan,"period photos, betting bound",500,500,0.9957339088836221,0.07727782644318165,0.0683172746785161,0.08665994064672657
+FSA/OWI,pan,"modern photos, no weights, t bound",1000,1000,0.8947515821192458,0.042598626736492895,0.03605222949834984,0.049818399997278204
+FSA/OWI,pan,"modern photos, no weights, betting bound",1000,1000,0.8840407014159202,0.04137856582639013,0.03485391476322002,0.04853142677887015
+FSA/OWI,pan,"modern photos, logistic weights, clipped at 10, t bound",1000,257,0.8840407014159202,0.04137856582639013,0.03485391476322002,0.04853142677887015
+FSA/OWI,pan,"modern photos, logistic weights, clipped at 10, betting bound",1000,257,0.0,nan,nan,nan
+FSA/OWI,pan,"modern photos, KMM weights, t bound",1000,55,0.0,nan,nan,nan
+FSA/OWI,pan,"modern photos, KMM weights, betting bound",1000,55,0.0,nan,nan,nan
+FSA/OWI,pan,"modern photos, no weights, t bound",3000,3000,0.9049411036016408,0.04395547695945549,0.03737336319279293,0.051215684343637075
+FSA/OWI,pan,"modern photos, no weights, betting bound",3000,3000,0.8947515821192458,0.042598626736492895,0.03605222949834984,0.049818399997278204
+FSA/OWI,pan,"modern photos, logistic weights, clipped at 10, t bound",3000,732,0.9234274491819165,0.04700260127499394,0.04028162895621572,0.05431818913083153
+FSA/OWI,pan,"modern photos, logistic weights, clipped at 10, betting bound",3000,732,0.8728506718580569,0.04022617537711749,0.03373784527558764,0.04733860811025559
+FSA/OWI,pan,"modern photos, KMM weights, t bound",3000,116,0.8612484817725775,0.03913492041406073,0.03269554326606624,0.046206191980931115
+FSA/OWI,pan,"modern photos, KMM weights, betting bound",3000,116,0.0,nan,nan,nan
+FSA/OWI,pan,"modern photos, no weights, t bound",11000,11000,0.9144692165998511,0.04543924849319326,0.0387937257288244,0.052713869833970986
+FSA/OWI,pan,"modern photos, no weights, betting bound",11000,11000,0.9144692165998511,0.04543924849319326,0.0387937257288244,0.052713869833970986
+FSA/OWI,pan,"modern photos, logistic weights, clipped at 10, t bound",11000,2711,0.9551736102512396,0.05518362416716894,0.04802936944436532,0.06293957444518276
+FSA/OWI,pan,"modern photos, logistic weights, clipped at 10, betting bound",11000,2711,0.9476701249846112,0.052783020602013384,0.045799962818123326,0.060384935856032516
+FSA/OWI,pan,"modern photos, KMM weights, t bound",11000,356,0.9318934356800964,0.04876829766375161,0.04196186093739117,0.05616919324510074
+FSA/OWI,pan,"modern photos, KMM weights, betting bound",11000,356,0.0,nan,nan,nan
+Prokudin-Gorskii,ortho,"period photos, t bound",305,305,0.37100378073682666,0.06913181583418807,0.06067417967136745,0.07830253579996617
+Prokudin-Gorskii,ortho,"period photos, betting bound",305,305,0.0,nan,nan,nan
+Prokudin-Gorskii,ortho,"modern photos, no weights, t bound",1000,1000,0.7854339712258962,0.1389372816641745,0.1282739107934808,0.1496445610273189
+Prokudin-Gorskii,ortho,"modern photos, no weights, betting bound",1000,1000,0.7573215189261863,0.1349235712577814,0.1243424686967456,0.14551563136182535
+Prokudin-Gorskii,ortho,"modern photos, logistic weights, clipped at 10, t bound",1000,206,0.9829294307664943,0.17733110863182164,0.16577226642352993,0.18876797194688635
+Prokudin-Gorskii,ortho,"modern photos, logistic weights, clipped at 10, betting bound",1000,206,0.905316869041224,0.15770664016772318,0.14651492768670493,0.16905690121483866
+Prokudin-Gorskii,ortho,"modern photos, KMM weights, t bound",1000,44,0.0,nan,nan,nan
+Prokudin-Gorskii,ortho,"modern photos, KMM weights, betting bound",1000,44,0.0,nan,nan,nan
+Prokudin-Gorskii,ortho,"modern photos, no weights, t bound",3000,3000,0.8129782891272787,0.14296183647655963,0.13224987029008048,0.15382842447742168
+Prokudin-Gorskii,ortho,"modern photos, no weights, betting bound",3000,3000,0.7993832213262311,0.14096187771969912,0.13027397376638383,0.1517631381603639
+Prokudin-Gorskii,ortho,"modern photos, logistic weights, clipped at 10, t bound",3000,638,0.9882513420874626,0.1796619124764758,0.16807271489651246,0.19116057492462837
+Prokudin-Gorskii,ortho,"modern photos, logistic weights, clipped at 10, betting bound",3000,638,0.9718870704991474,0.17330246668217883,0.161822302887128,0.18469856488377662
+Prokudin-Gorskii,ortho,"modern photos, KMM weights, t bound",3000,107,0.6688869803058337,0.12224626592714753,0.1118673989506751,0.13249654453686122
+Prokudin-Gorskii,ortho,"modern photos, KMM weights, betting bound",3000,107,0.0,nan,nan,nan
+Prokudin-Gorskii,ortho,"modern photos, no weights, t bound",11000,11000,0.8388364488331477,0.14686188576942377,0.1360208214834719,0.157811022503612
+Prokudin-Gorskii,ortho,"modern photos, no weights, betting bound",11000,11000,0.8388364488331477,0.14686188576942377,0.1360208214834719,0.157811022503612
+Prokudin-Gorskii,ortho,"modern photos, logistic weights, clipped at 10, t bound",11000,2306,0.9935434192410357,0.18233912327715338,0.17064137989307968,0.1939293762480541
+Prokudin-Gorskii,ortho,"modern photos, logistic weights, clipped at 10, betting bound",11000,2306,0.9882513420874626,0.1796619124764758,0.16807271489651246,0.19116057492462837
+Prokudin-Gorskii,ortho,"modern photos, KMM weights, t bound",11000,380,0.9775412937839274,0.17527263836814355,0.16377494883189386,0.1867024854286915
+Prokudin-Gorskii,ortho,"modern photos, KMM weights, betting bound",11000,380,0.8850128382833818,0.1542333283839079,0.14313626246001185,0.16543380356129983
+FSA/OWI,ortho,"period photos, t bound",500,500,0.9962448713866554,0.07789891578433994,0.06872352840679981,0.08756833941922407
+FSA/OWI,ortho,"period photos, betting bound",500,500,0.9962448713866554,0.07789891578433994,0.06872352840679981,0.08756833941922407
+FSA/OWI,ortho,"modern photos, no weights, t bound",1000,1000,0.7572496473803587,0.03286567912557575,0.026060265857823173,0.039978808423873864
+FSA/OWI,ortho,"modern photos, no weights, betting bound",1000,1000,0.7292597386635478,0.03176830539866781,0.024948879193462645,0.03887866200130411
+FSA/OWI,ortho,"modern photos, logistic weights, clipped at 10, t bound",1000,251,0.41444729825657617,0.0234101626826881,0.016560473853038674,0.03042293504820686
+FSA/OWI,ortho,"modern photos, logistic weights, clipped at 10, betting bound",1000,251,0.0,nan,nan,nan
+FSA/OWI,ortho,"modern photos, KMM weights, t bound",1000,68,0.0,nan,nan,nan
+FSA/OWI,ortho,"modern photos, KMM weights, betting bound",1000,68,0.0,nan,nan,nan
+FSA/OWI,ortho,"modern photos, no weights, t bound",3000,3000,0.7849828444740697,0.03419874074028311,0.02740693949065711,0.04131021825462725
+FSA/OWI,ortho,"modern photos, no weights, betting bound",3000,3000,0.7712020434145519,0.03352073638853064,0.026732168018972408,0.04063536440694604
+FSA/OWI,ortho,"modern photos, logistic weights, clipped at 10, t bound",3000,764,0.6724765629171726,0.029828389600693107,0.022978035587124523,0.03688805473238924
+FSA/OWI,ortho,"modern photos, logistic weights, clipped at 10, betting bound",3000,764,0.0,nan,nan,nan
+FSA/OWI,ortho,"modern photos, KMM weights, t bound",3000,138,0.0,nan,nan,nan
+FSA/OWI,ortho,"modern photos, KMM weights, betting bound",3000,138,0.0,nan,nan,nan
+FSA/OWI,ortho,"modern photos, no weights, t bound",11000,11000,0.8115075223896373,0.03560039055976434,0.028805654455529628,0.04271187694925719
+FSA/OWI,ortho,"modern photos, no weights, betting bound",11000,11000,0.8115075223896373,0.03560039055976434,0.028805654455529628,0.04271187694925719
+FSA/OWI,ortho,"modern photos, logistic weights, clipped at 10, t bound",11000,2824,0.7849828444740697,0.03419874074028311,0.02740693949065711,0.04131021825462725
+FSA/OWI,ortho,"modern photos, logistic weights, clipped at 10, betting bound",11000,2824,0.7434715333668251,0.032312279798209914,0.025486669973623484,0.03943128791531117
+FSA/OWI,ortho,"modern photos, KMM weights, t bound",11000,440,0.6432372996494057,0.02893936439040464,0.02207294324658576,0.036009479920243274
+FSA/OWI,ortho,"modern photos, KMM weights, betting bound",11000,440,0.0,nan,nan,nan
+Prokudin-Gorskii,blue,"period photos, t bound",305,305,0.0,nan,nan,nan
+Prokudin-Gorskii,blue,"period photos, betting bound",305,305,0.0,nan,nan,nan
+Prokudin-Gorskii,blue,"modern photos, no weights, t bound",1000,1000,0.3799183977578346,0.10224395067252806,0.09125983741212443,0.11392092582929625
+Prokudin-Gorskii,blue,"modern photos, no weights, betting bound",1000,1000,0.31514388120397013,0.08503806563905494,0.07433864938077878,0.09639064918255082
+Prokudin-Gorskii,blue,"modern photos, logistic weights, clipped at 10, t bound",1000,196,0.7833832378612363,0.18971966949709967,0.17786419988822938,0.20168920613033298
+Prokudin-Gorskii,blue,"modern photos, logistic weights, clipped at 10, betting bound",1000,196,0.0,nan,nan,nan
+Prokudin-Gorskii,blue,"modern photos, KMM weights, t bound",1000,34,0.696315904619673,0.17442623624790676,0.1626565822492269,0.18656556136157
+Prokudin-Gorskii,blue,"modern photos, KMM weights, betting bound",1000,34,0.0,nan,nan,nan
+Prokudin-Gorskii,blue,"modern photos, no weights, t bound",3000,3000,0.4327129524465891,0.11636576976111965,0.1050575005456971,0.12823352194669282
+Prokudin-Gorskii,blue,"modern photos, no weights, betting bound",3000,3000,0.4059866934147236,0.10933351387098315,0.09815641528134847,0.12109371049942272
+Prokudin-Gorskii,blue,"modern photos, logistic weights, clipped at 10, t bound",3000,627,0.8243476728914767,0.19678918310120566,0.18507557359604793,0.20868517263164163
+Prokudin-Gorskii,blue,"modern photos, logistic weights, clipped at 10, betting bound",3000,627,0.7691131366674561,0.18721991563132598,0.17539213474295917,0.1992410633737468
+Prokudin-Gorskii,blue,"modern photos, KMM weights, t bound",3000,74,0.6814053605305825,0.171649879806771,0.159929911385788,0.18383998410815355
+Prokudin-Gorskii,blue,"modern photos, KMM weights, betting bound",3000,74,0.0,nan,nan,nan
+Prokudin-Gorskii,blue,"modern photos, no weights, t bound",11000,11000,0.4887770003678317,0.13042005434705317,0.11898835550394371,0.14237679086304694
+Prokudin-Gorskii,blue,"modern photos, no weights, betting bound",11000,11000,0.47420288458886,0.12688334063667422,0.11546221577292234,0.13882628101584
+Prokudin-Gorskii,blue,"modern photos, logistic weights, clipped at 10, t bound",11000,2292,0.873645201725882,0.20533263710788485,0.1936998897684746,0.21718247643592864
+Prokudin-Gorskii,blue,"modern photos, logistic weights, clipped at 10, betting bound",11000,2292,0.8497904221725295,0.20112819723445322,0.18944835214603342,0.2130029261417729
+Prokudin-Gorskii,blue,"modern photos, KMM weights, t bound",11000,263,0.8618901846401705,0.2032192098627469,0.19154551284295754,0.2150278480235732
+Prokudin-Gorskii,blue,"modern photos, KMM weights, betting bound",11000,263,0.0,nan,nan,nan
+FSA/OWI,blue,"period photos, t bound",500,500,0.9958682748396924,0.09000307361501923,0.07940577670438854,0.10100711986525145
+FSA/OWI,blue,"period photos, betting bound",500,500,0.9958682748396924,0.09000307361501923,0.07940577670438854,0.10100711986525145
+FSA/OWI,blue,"modern photos, no weights, t bound",1000,1000,0.35666551374559446,0.02850397423787008,0.02035959819073334,0.03694450470738423
+FSA/OWI,blue,"modern photos, no weights, betting bound",1000,1000,0.28088346353810506,0.025580785459283405,0.01723919396943483,0.03432948309107695
+FSA/OWI,blue,"modern photos, logistic weights, clipped at 10, t bound",1000,238,0.0,nan,nan,nan
+FSA/OWI,blue,"modern photos, logistic weights, clipped at 10, betting bound",1000,238,0.0,nan,nan,nan
+FSA/OWI,blue,"modern photos, KMM weights, t bound",1000,52,0.41778011878053267,0.03079558738595299,0.02264152914799752,0.03922026728047757
+FSA/OWI,blue,"modern photos, KMM weights, betting bound",1000,52,0.0,nan,nan,nan
+FSA/OWI,blue,"modern photos, no weights, t bound",3000,3000,0.41778011878053267,0.03079558738595299,0.02264152914799752,0.03922026728047757
+FSA/OWI,blue,"modern photos, no weights, betting bound",3000,3000,0.38724597540912536,0.029623781993226794,0.021456840264393713,0.038061768898706216
+FSA/OWI,blue,"modern photos, logistic weights, clipped at 10, t bound",3000,724,0.25031234823473225,0.02443886360612637,0.015969706600374743,0.033504384560690076
+FSA/OWI,blue,"modern photos, logistic weights, clipped at 10, betting bound",3000,724,0.0,nan,nan,nan
+FSA/OWI,blue,"modern photos, KMM weights, t bound",3000,144,0.5101486785877075,0.03367990846878561,0.02549673965534321,0.04218352066188062
+FSA/OWI,blue,"modern photos, KMM weights, betting bound",3000,144,0.0,nan,nan,nan
+FSA/OWI,blue,"modern photos, no weights, t bound",11000,11000,0.4796048440077863,0.032840864415367425,0.02465080352238927,0.041284846974522414
+FSA/OWI,blue,"modern photos, no weights, betting bound",11000,11000,0.46381989203604806,0.032361346229041875,0.024183894434100094,0.04080181949451935
+FSA/OWI,blue,"modern photos, logistic weights, clipped at 10, t bound",11000,2660,0.3112281405097297,0.0267837529341068,0.01860541255439275,0.03536051995217457
+FSA/OWI,blue,"modern photos, logistic weights, clipped at 10, betting bound",11000,2660,0.0,nan,nan,nan
+FSA/OWI,blue,"modern photos, KMM weights, t bound",11000,388,0.46381989203604806,0.032361346229041875,0.024183894434100094,0.04080181949451935
+FSA/OWI,blue,"modern photos, KMM weights, betting bound",11000,388,0.0,nan,nan,nan

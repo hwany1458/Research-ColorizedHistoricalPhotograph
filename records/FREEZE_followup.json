@@ -1,0 +1,75 @@
+{
+ "version": "1.0",
+ "fixed_at": "2026-12-25T15:07:29+09:00",
+ "config": {
+  "version": "1.0",
+  "seed": 20270203,
+  "strength": {
+   "ddc": 0.55,
+   "cic": 0.55,
+   "flux": 0.35
+  },
+  "adaptive_ddc": {
+   "edges": [
+    0.01,
+    0.03,
+    0.08,
+    0.16,
+    0.3
+   ],
+   "strength": [
+    0.743,
+    0.645,
+    0.594,
+    0.541,
+    0.481,
+    0.322
+   ]
+  },
+  "strength_source": "Lowest share of wrong pixels over the three films, both collections with equal weight: 480 Prokudin-Gorskii test photos and 500 FSA/OWI photos of the main study (64 x 64 maps, 2026-12-25). Not changed after that.",
+  "n_fsa_min": 120,
+  "n_modern": 10000,
+  "modern_sizes": [
+   1000,
+   3000,
+   11000
+  ],
+  "bootstrap": 10000,
+  "flux_extra": {
+   "plain": "Colorize this black and white photograph with natural, realistic colors. Keep everything else unchanged.",
+   "muted": "Colorize this black and white photograph with muted, slightly desaturated natural colors. Keep everything else unchanged.",
+   "fsa1940": "Restore the original colors of this historical photograph from around 1940. Keep the composition and all details unchanged."
+  }
+ },
+ "hypotheses": {
+  "order": "E1 to E5 in this order; after the first failure the rest is exploratory. Wrong pixel: Lab colour error above 20 after the tint of the photo is matched. 95% bootstrap interval over groups of photos.",
+  "E1": "new FSA/OWI photos, panchromatic: DDColor at strength 0.55 has fewer wrong pixels than gray",
+  "E2": "new FSA/OWI photos, panchromatic: DDColor at strength 0.55 has fewer wrong pixels than DDColor as it comes",
+  "E3": "panchromatic: FLUX.2 at strength 0.35 has fewer wrong pixels than gray on the new FSA/OWI photos AND on the Prokudin-Gorskii calibration photos, which FLUX.2 has never been run on",
+  "E4": "blue-sensitive: DDColor at 0.55 (new FSA/OWI) and FLUX.2 at 0.35 (new FSA/OWI and Prokudin-Gorskii calibration photos) all have fewer wrong pixels than gray",
+  "E5": "new FSA/OWI photos, panchromatic: strength that falls with the predicted chance of error has fewer wrong pixels than one strength for all pixels (DDColor)"
+ },
+ "sha256": {
+  "config.json": "1013bdd191b51c05538694b0384b780827410fd95ebb4df5fa7a6ada373a5213",
+  "photos.json": "5aa82f8ab4741c996b5de878e7a9d39208d32d6f78241d3ac796edfcf12a7e6e",
+  "modern.json": "a7dc829b9c09421125baf1c791eadbd73baf218d51281a3c4f1e101c42267c7f",
+  "__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "common.py": "23a995e74e8c6d07312d9bf256b1227f15a5f1c89474427e94e1b9b379bcaae5",
+  "ctx.py": "e1b51cc252da2c4be4c018001b3e3ddf57c31c0f3546c07fc7a222efbc766968",
+  "film.py": "39877f4e8a11104e5dfb686d1c16d237b712cb948ddd4636187d951bc849e57b",
+  "measure.py": "673d9a8037a11f8d0ba102124b72ac39c9d90768cb43a0a21cc1f3dfcf0e01b8",
+  "models.py": "b234e86aec5c317a29735453caab56746b753216c015dc264e91d7c3fd595169",
+  "net.py": "dbb47aec3cdcd4af76c2351b928fe1b43ff455579c676cbd454cdc9c2c97bab7",
+  "predict.py": "cccb8a6a4c347f09e40ca8576c0b9e33a08a6dd986a4b1637238f10e4cbe4dd4",
+  "refs.py": "8459582e70b51698f4c454405519e56f624682e14d52578f950c99f917410868",
+  "scenes.py": "00d7fd6889ddb28bfa744718fc8a95f819c892cd73dcea885e5c840b1c10a1ea",
+  "stats.py": "5a0de3ca8c90ca5976634925e60234f3a609f7dd7def42c16f5c9e3c302703cd",
+  "1_prepare.py": "1458165984098082dafa7d2df14ccaa2dc76ec11cd6c2db6428b8677e7723723",
+  "2_colorize.py": "4eaa840cc524aa1c28b76eb8d990287cffaa8a538a43c69168a5ba6c009cd66f",
+  "3_flux.py": "31b11ee8640607d13a629d520a5ee818d7ca06a2f432a13c368f577336c330b8",
+  "4_deoldify.py": "6de0c7e7822145719c66d7f8f8a4bd9f8b8ddcdfe16fcc5f1d4130d0f5dcb61f",
+  "5_predict.py": "f575eec84357d7d18f32ec65aae61d7bfc5f1186ca40edc559524d4e10803340",
+  "6_modern.py": "ceaae99eaf2913b9e65ec4e4872948996f3239196233f0545a72c566e24da37f",
+  "7_analyze.py": "1d7421fe9fd02fdcfcca690afe61d52856cdddfdbfc222e07bf5e813a4c3be3d"
+ }
+}

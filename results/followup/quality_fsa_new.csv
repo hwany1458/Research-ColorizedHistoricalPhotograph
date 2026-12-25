@@ -1,0 +1,408 @@
+id,area_left,cast,chroma,verdict
+fsac1a33849,0.85,1.7,3.0,low colour
+fsac1a33850,0.85,10.3,10.4,used
+fsac1a33854,0.84,4.7,10.2,used
+fsac1a33870,0.85,20.1,20.5,used
+fsac1a33871,0.839,7.8,9.4,same scene as a photo of the main study
+fsac1a33878,0.847,4.7,9.3,used
+fsac1a33883,0.838,5.3,6.0,used
+fsac1a33884,0.846,6.7,8.6,used
+fsac1a33890,0.796,27.6,25.6,cast
+fsac1a33902,0.81,3.0,10.9,used
+fsac1a33906,0.851,5.7,12.9,used
+fsac1a33907,0.843,4.0,8.2,used
+fsac1a33911,0.846,9.8,22.3,used
+fsac1a33912,0.849,4.3,6.9,used
+fsac1a33915,0.85,2.8,9.9,used
+fsac1a33922,0.836,2.6,9.0,used
+fsac1a33926,0.85,12.2,18.9,used
+fsac1a33927,0.85,13.2,17.2,same scene as a photo of the main study
+fsac1a33928,0.831,7.1,8.8,used
+fsac1a33929,0.847,9.9,13.4,used
+fsac1a33938,0.85,5.2,10.5,used
+fsac1a33942,0.849,4.0,7.5,used
+fsac1a33947,0.85,17.8,20.1,same scene as a photo of the main study
+fsac1a33956,0.849,8.1,13.0,used
+fsac1a33960,0.849,10.0,12.0,used
+fsac1a33961,0.814,11.0,18.2,used
+fsac1a33974,0.849,22.4,22.3,used
+fsac1a33978,0.849,19.4,21.0,used
+fsac1a33983,0.848,18.3,18.6,used
+fsac1a33984,0.851,5.7,11.0,used
+fsac1a33986,0.85,5.4,10.5,used
+fsac1a33990,0.85,29.8,28.4,cast
+fsac1a33992,0.847,5.4,7.5,used
+fsac1a33996,0.85,6.2,12.1,used
+fsac1a34004,0.84,17.5,16.8,used
+fsac1a34005,0.85,34.5,28.3,cast
+fsac1a34006,0.846,5.5,9.0,used
+fsac1a34013,0.848,15.3,16.7,used
+fsac1a34014,0.848,18.8,18.0,used
+fsac1a34016,0.849,29.2,28.6,cast
+fsac1a34017,0.85,13.3,15.5,used
+fsac1a34021,0.845,11.9,12.9,used
+fsac1a34028,0.85,15.6,17.5,used
+fsac1a34033,0.848,4.8,9.3,used
+fsac1a34035,0.846,6.2,8.7,same scene as a photo of the main study
+fsac1a34036,0.848,4.8,13.8,used
+fsac1a34037,0.851,3.1,8.4,used
+fsac1a34039,0.85,3.3,6.4,used
+fsac1a34043,0.848,9.9,12.0,used
+fsac1a34050,0.85,29.7,27.3,cast
+fsac1a34051,0.85,11.9,12.4,used
+fsac1a34067,0.807,11.3,14.7,used
+fsac1a34069,0.816,4.6,9.4,used
+fsac1a34070,0.797,12.0,12.4,used
+fsac1a34074,0.824,8.9,10.2,used
+fsac1a34076,0.819,10.6,13.3,used
+fsac1a34085,0.846,28.9,27.7,cast
+fsac1a34097,0.848,6.1,9.9,used
+fsac1a34099,0.847,8.2,9.7,used
+fsac1a34100,0.845,13.1,14.1,used
+fsac1a34101,0.84,5.3,11.4,used
+fsac1a34105,0.85,15.4,16.4,used
+fsac1a34109,0.847,13.1,12.3,used
+fsac1a34110,0.849,24.9,26.2,used
+fsac1a34112,0.848,9.3,9.4,used
+fsac1a34131,0.848,11.6,15.6,used
+fsac1a34132,0.85,13.8,17.3,used
+fsac1a34139,0.85,9.9,19.3,used
+fsac1a34140,0.85,21.9,21.2,used
+fsac1a34142,0.85,12.8,19.5,used
+fsac1a34143,0.849,8.8,11.2,used
+fsac1a34144,0.851,12.9,15.6,used
+fsac1a34147,0.85,9.2,12.3,used
+fsac1a34148,0.85,15.7,15.5,used
+fsac1a34149,0.849,7.4,12.3,used
+fsac1a34150,0.849,8.9,15.4,used
+fsac1a34152,0.85,11.2,13.2,used
+fsac1a34167,0.817,14.9,17.1,used
+fsac1a34168,0.811,20.5,20.2,used
+fsac1a34169,0.808,24.6,24.7,used
+fsac1a34173,0.849,16.1,15.7,used
+fsac1a34179,0.849,6.9,10.7,used
+fsac1a34182,0.849,12.0,13.9,used
+fsac1a34184,0.845,15.2,15.6,used
+fsac1a34185,0.849,14.0,18.1,used
+fsac1a34187,0.846,5.8,8.3,used
+fsac1a34188,0.849,9.8,11.7,used
+fsac1a34189,0.849,8.5,13.9,same scene as a photo of the main study
+fsac1a34193,0.848,15.9,17.6,used
+fsac1a34195,0.849,11.7,16.8,used
+fsac1a34196,0.786,14.5,20.8,used
+fsac1a34204,0.846,11.8,12.4,used
+fsac1a34213,0.837,2.4,7.0,used
+fsac1a34217,0.846,7.4,8.8,used
+fsac1a34218,0.801,13.1,15.3,used
+fsac1a34219,0.817,3.0,7.9,used
+fsac1a34230,0.818,11.3,14.9,used
+fsac1a34231,0.817,11.5,15.4,used
+fsac1a34233,0.85,10.8,13.8,used
+fsac1a34235,0.784,9.2,16.3,used
+fsac1a34237,0.831,21.4,21.1,used
+fsac1a34243,0.85,4.4,8.9,used
+fsac1a34245,0.844,2.3,8.3,used
+fsac1a34246,0.849,6.1,9.3,used
+fsac1a34247,0.85,3.8,7.9,used
+fsac1a34248,0.85,5.1,8.2,used
+fsac1a34249,0.845,4.7,7.7,used
+fsac1a34256,0.849,9.2,12.2,used
+fsac1a34262,0.85,3.8,9.1,used
+fsac1a34263,0.849,21.7,18.2,used
+fsac1a34264,0.85,3.6,14.7,used
+fsac1a34275,0.846,5.5,6.6,used
+fsac1a34276,0.85,10.9,11.5,used
+fsac1a34277,0.85,7.8,15.9,used
+fsac1a34281,0.849,9.9,12.3,used
+fsac1a34283,0.849,7.0,7.4,used
+fsac1a34288,0.839,7.4,9.8,used
+fsac1a34297,0.844,3.1,7.5,used
+fsac1a34298,0.851,9.0,9.9,used
+fsac1a34301,0.848,6.9,8.0,used
+fsac1a34303,0.849,8.5,8.9,used
+fsac1a34307,0.851,7.3,7.8,used
+fsac1a34309,0.85,20.4,21.6,used
+fsac1a34310,0.851,18.7,18.5,used
+fsac1a34320,0.848,9.1,10.6,used
+fsac1a34322,0.85,8.1,10.7,used
+fsac1a34324,0.849,11.8,17.2,used
+fsac1a34326,0.849,6.8,8.2,used
+fsac1a34332,0.85,34.1,32.8,cast
+fsac1a34336,0.848,9.4,11.3,used
+fsac1a34337,0.845,8.4,8.8,used
+fsac1a34338,0.848,12.8,12.2,used
+fsac1a34347,0.846,16.8,16.4,used
+fsac1a34348,0.826,14.6,16.3,used
+fsac1a34356,0.851,15.3,13.7,used
+fsac1a34357,0.848,5.9,6.8,used
+fsac1a34359,0.766,4.4,7.8,used
+fsac1a34360,0.839,4.1,5.7,used
+fsac1a34361,0.85,20.2,23.3,used
+fsac1a34364,0.848,9.6,12.4,used
+fsac1a34365,0.85,6.8,7.6,used
+fsac1a34367,0.848,27.6,26.7,cast
+fsac1a34368,0.848,6.9,14.0,used
+fsac1a34370,0.846,20.0,20.0,used
+fsac1a34371,0.841,18.2,16.6,used
+fsac1a34377,0.839,14.5,15.2,used
+fsac1a34380,0.844,8.4,11.2,used
+fsac1a34384,0.851,3.0,8.4,used
+fsac1a34385,0.848,11.4,13.0,same scene as a photo of the main study
+fsac1a34386,0.85,17.6,19.7,used
+fsac1a34387,0.849,13.8,15.8,used
+fsac1a34389,0.848,10.6,14.6,used
+fsac1a34390,0.849,4.5,9.5,used
+fsac1a34392,0.84,5.7,9.5,used
+fsac1a34393,0.847,1.1,3.8,low colour
+fsac1a34394,0.846,2.3,4.3,low colour
+fsac1a34399,0.85,8.4,8.7,used
+fsac1a34400,0.836,9.0,11.5,used
+fsac1a34402,0.85,3.9,9.5,used
+fsac1a34409,0.81,3.4,6.8,used
+fsac1a34411,0.85,10.8,12.1,used
+fsac1a34416,0.81,19.0,19.8,used
+fsac1a34417,0.831,12.4,13.1,used
+fsac1a34418,0.826,6.3,7.9,used
+fsac1a34420,0.779,12.1,14.7,used
+fsac1a34425,0.804,9.4,16.2,same scene as a photo of the main study
+fsac1a34432,0.848,31.4,23.0,cast
+fsac1a34433,0.848,21.5,19.4,used
+fsac1a34434,0.753,1.5,5.4,used
+fsac1a34438,0.767,2.3,6.8,used
+fsac1a34439,0.848,11.9,13.0,used
+fsac1a34444,0.848,18.5,16.3,used
+fsac1a34456,0.717,6.4,11.2,used
+fsac1a34463,0.746,4.4,8.8,used
+fsac1a34469,0.753,3.8,10.2,used
+fsac1a34470,0.821,2.0,9.1,same scene as a photo of the main study
+fsac1a34471,0.838,11.0,19.6,used
+fsac1a34472,0.82,8.8,12.0,same scene as a photo of the main study
+fsac1a34473,0.81,5.5,12.7,used
+fsac1a34476,0.831,5.7,11.1,used
+fsac1a34481,0.821,6.0,7.5,used
+fsac1a34483,0.823,8.9,9.6,used
+fsac1a34489,0.807,13.4,14.9,same scene as a photo of the main study
+fsac1a34494,0.848,16.4,17.7,used
+fsac1a34495,0.831,8.3,9.8,used
+fsac1a34499,0.824,9.0,15.0,used
+fsac1a34503,0.827,8.8,15.9,used
+fsac1a34505,0.83,2.1,9.6,used
+fsac1a34508,0.815,4.7,9.4,used
+fsac1a34510,0.832,5.5,8.1,used
+fsac1a34518,0.736,2.0,8.4,used
+fsac1a34530,0.82,10.6,11.9,same scene as a photo of the main study
+fsac1a34531,0.85,13.4,12.9,same scene as a photo of the main study
+fsac1a34534,0.848,10.2,11.4,used
+fsac1a34541,0.837,5.0,12.2,used
+fsac1a34542,0.804,5.1,11.1,used
+fsac1a34543,0.689,2.4,9.0,used
+fsac1a34544,0.838,2.1,9.8,used
+fsac1a34545,0.8,6.3,11.9,used
+fsac1a34550,0.824,5.0,7.4,used
+fsac1a34556,0.849,3.3,6.2,used
+fsac1a34564,0.85,3.2,13.6,used
+fsac1a34567,0.848,4.7,19.7,used
+fsac1a34568,0.849,11.9,15.1,used
+fsac1a34570,0.842,8.7,13.6,same scene as a photo of the main study
+fsac1a34572,0.818,8.9,11.8,used
+fsac1a34575,0.85,11.5,13.5,used
+fsac1a34577,0.828,14.6,15.8,used
+fsac1a34585,0.794,6.0,8.3,used
+fsac1a34602,0.73,18.2,20.9,used
+fsac1a34603,0.69,3.4,3.7,low colour
+fsac1a34604,0.751,2.3,5.2,used
+fsac1a34605,0.74,5.6,7.8,used
+fsac1a34612,0.734,2.3,3.4,low colour
+fsac1a34622,0.832,6.9,7.0,used
+fsac1a34623,0.799,13.5,15.9,used
+fsac1a34624,0.841,7.7,9.3,used
+fsac1a34625,0.828,9.2,10.0,used
+fsac1a34629,0.84,9.6,8.4,used
+fsac1a34633,0.826,3.4,6.0,used
+fsac1a34635,0.745,20.1,15.1,used
+fsac1a34637,0.808,9.6,10.3,used
+fsac1a34638,0.819,8.6,11.4,used
+fsac1a34644,0.801,20.1,20.6,used
+fsac1a34648,0.8,13.6,13.5,used
+fsac1a34653,0.786,14.8,14.9,used
+fsac1a34662,0.825,3.1,3.3,low colour
+fsac1a34663,0.8,1.8,2.9,low colour
+fsac1a34667,0.798,1.4,2.4,low colour
+fsac1a34678,0.811,7.8,8.9,used
+fsac1a34684,0.828,2.9,6.7,used
+fsac1a34685,0.812,8.6,16.1,used
+fsac1a34686,0.802,5.1,9.1,used
+fsac1a34687,0.815,8.3,9.7,used
+fsac1a34694,0.809,14.8,13.6,same scene as a photo of the main study
+fsac1a34696,0.803,13.0,13.7,used
+fsac1a34697,0.823,6.5,9.7,used
+fsac1a34701,0.84,5.5,7.2,used
+fsac1a34710,0.842,5.6,6.8,used
+fsac1a34714,0.809,3.4,8.2,same scene as a photo of the main study
+fsac1a34720,0.797,4.0,9.8,used
+fsac1a34724,0.807,5.8,7.3,used
+fsac1a34725,0.848,12.1,14.9,used
+fsac1a34727,0.802,2.4,6.8,used
+fsac1a34730,0.799,7.7,9.1,used
+fsac1a34731,0.806,9.3,11.5,used
+fsac1a34732,0.835,3.4,9.5,used
+fsac1a34734,0.803,3.9,5.7,used
+fsac1a34743,0.811,5.9,9.8,used
+fsac1a34762,0.81,11.2,15.6,used
+fsac1a34763,0.809,1.4,7.3,used
+fsac1a34768,0.835,21.0,27.2,used
+fsac1a34770,0.796,10.4,20.3,used
+fsac1a34778,0.805,2.4,4.5,low colour
+fsac1a34780,0.85,9.3,12.8,used
+fsac1a34785,0.789,3.5,9.1,used
+fsac1a34786,0.805,1.4,9.0,used
+fsac1a34790,0.764,4.2,7.4,used
+fsac1a34791,0.703,2.8,6.0,used
+fsac1a34793,0.846,8.3,9.4,used
+fsac1a34800,0.794,2.2,3.5,low colour
+fsac1a34801,0.824,3.4,5.6,used
+fsac1a34804,0.801,5.0,5.8,used
+fsac1a34808,0.806,6.1,7.9,used
+fsac1a34811,0.832,1.3,5.3,used
+fsac1a34816,0.805,2.2,4.1,low colour
+fsac1a34818,0.791,3.9,4.5,low colour
+fsac1a34820,0.81,10.7,10.4,used
+fsac1a34832,0.791,2.7,9.4,same scene as a photo of the main study
+fsac1a34836,0.765,2.9,4.7,low colour
+fsac1a34838,0.837,1.3,4.8,low colour
+fsac1a34840,0.816,3.6,6.0,used
+fsac1a34841,0.801,0.3,4.7,low colour
+fsac1a34855,0.836,2.8,4.9,low colour
+fsac1a34856,0.841,5.4,7.8,used
+fsac1a34857,0.722,3.5,6.4,used
+fsac1a34869,0.848,5.5,10.1,used
+fsac1a34871,0.606,2.1,4.1,low colour
+fsac1a34877,0.85,4.3,9.3,used
+fsac1a34878,0.848,3.9,7.7,used
+fsac1a34879,0.687,2.7,5.9,used
+fsac1a34885,0.817,2.2,4.5,low colour
+fsac1a34889,0.848,5.8,8.6,used
+fsac1a34893,0.85,6.7,9.7,used
+fsac1a34913,0.843,0.5,7.1,used
+fsac1a34914,0.845,1.5,4.0,low colour
+fsac1a34919,0.845,1.6,4.5,low colour
+fsac1a34921,0.848,4.1,10.1,used
+fsac1a34923,0.848,3.3,5.9,used
+fsac1a34926,0.846,3.3,9.4,used
+fsac1a34932,0.824,1.4,6.0,used
+fsac1a34945,0.813,2.7,5.7,used
+fsac1a34947,0.776,1.5,3.1,low colour
+fsac1a34948,0.83,6.2,7.6,used
+fsac1a34955,0.674,8.8,9.8,used
+fsac1a34961,0.774,11.5,12.5,used
+fsac1a34965,0.836,7.4,9.5,used
+fsac1a34967,0.755,2.1,5.9,used
+fsac1a34968,0.827,3.1,6.4,used
+fsac1a34969,0.834,7.0,9.3,used
+fsac1a34974,0.832,6.1,7.4,used
+fsac1a34975,0.84,9.1,11.4,used
+fsac1a34977,0.848,8.9,15.7,used
+fsac1a34979,0.85,12.0,24.1,used
+fsac1a34985,0.826,2.4,4.9,low colour
+fsac1a34986,0.848,6.2,12.5,used
+fsac1a34989,0.836,10.9,12.0,used
+fsac1a34990,0.834,6.0,8.0,same scene as a photo of the main study
+fsac1a34991,0.841,15.1,15.2,used
+fsac1a34992,0.836,16.1,16.8,used
+fsac1a34994,0.848,15.9,15.0,used
+fsac1a35005,0.799,14.5,19.2,used
+fsac1a35006,0.765,7.6,11.4,used
+fsac1a35016,0.811,11.0,16.4,used
+fsac1a35017,0.818,10.2,13.2,used
+fsac1a35018,0.848,3.2,9.9,used
+fsac1a35023,0.828,12.6,14.1,used
+fsac1a35028,0.849,20.4,19.6,used
+fsac1a35040,0.788,5.9,7.6,used
+fsac1a35052,0.646,7.8,14.6,same scene as a photo of the main study
+fsac1a35054,0.694,6.3,14.4,used
+fsac1a35059,0.658,3.3,7.2,used
+fsac1a35071,0.825,16.1,14.6,used
+fsac1a35072,0.761,17.5,16.0,used
+fsac1a35073,0.826,16.5,15.4,used
+fsac1a35085,0.816,24.1,21.8,used
+fsac1a35087,0.842,5.5,14.9,used
+fsac1a35089,0.835,3.8,18.1,used
+fsac1a35100,0.823,23.1,18.8,used
+fsac1a35102,0.818,12.6,14.9,used
+fsac1a35105,0.809,7.1,11.5,used
+fsac1a35108,0.847,0.9,20.0,used
+fsac1a35109,0.84,2.6,18.4,used
+fsac1a35111,0.84,11.1,12.6,used
+fsac1a35113,0.842,8.0,17.2,used
+fsac1a35119,0.846,5.6,18.6,used
+fsac1a35127,0.848,15.0,18.2,used
+fsac1a35129,0.844,10.7,14.6,used
+fsac1a35130,0.85,6.9,16.6,used
+fsac1a35134,0.849,7.3,12.6,used
+fsac1a35141,0.846,3.7,4.4,low colour
+fsac1a35142,0.839,8.0,11.0,used
+fsac1a35145,0.846,12.4,15.2,used
+fsac1a35147,0.846,7.7,18.1,used
+fsac1a35167,0.842,7.0,9.2,used
+fsac1a35178,0.838,0.5,6.5,used
+fsac1a35183,0.813,2.4,11.2,used
+fsac1a35184,0.816,4.7,10.5,used
+fsac1a35198,0.812,12.0,18.2,used
+fsac1a35200,0.754,3.6,6.4,used
+fsac1a35201,0.798,5.4,11.5,used
+fsac1a35203,0.803,14.4,22.9,used
+fsac1a35204,0.815,17.1,21.0,used
+fsac1a35205,0.813,2.4,6.3,used
+fsac1a35207,0.807,7.2,14.9,used
+fsac1a35210,0.832,13.6,20.7,used
+fsac1a35212,0.817,5.8,7.6,used
+fsac1a35221,0.805,5.0,13.9,used
+fsac1a35222,0.813,6.6,13.5,used
+fsac1a35226,0.811,10.0,18.2,used
+fsac1a35228,0.821,6.2,10.9,used
+fsac1a35230,0.796,10.6,12.2,used
+fsac1a35238,0.816,3.3,12.0,used
+fsac1a35240,0.792,21.1,20.6,used
+fsac1a35241,0.793,2.7,12.0,used
+fsac1a35244,0.82,17.7,16.0,same scene as a photo of the main study
+fsac1a35248,0.825,11.3,13.6,used
+fsac1a35250,0.736,1.4,5.4,used
+fsac1a35252,0.813,11.5,12.0,used
+fsac1a35254,0.82,7.0,8.7,used
+fsac1a35259,0.801,3.2,10.4,same scene as a photo of the main study
+fsac1a35266,0.82,3.2,5.3,used
+fsac1a35276,0.778,3.1,6.1,used
+fsac1a35283,0.717,4.2,8.7,used
+fsac1a35286,0.654,2.3,6.5,used
+fsac1a35288,0.803,2.3,10.7,used
+fsac1a35289,0.829,0.5,11.9,used
+fsac1a35291,0.813,21.7,22.0,used
+fsac1a35292,0.607,1.1,4.7,low colour
+fsac1a35293,0.802,10.0,12.3,used
+fsac1a35301,0.848,5.1,7.2,used
+fsac1a35303,0.85,5.7,12.5,used
+fsac1a35307,0.559,0.8,3.4,area
+fsac1a35309,0.807,4.0,5.6,used
+fsac1a35328,0.785,1.3,8.4,used
+fsac1a35330,0.821,11.0,12.3,used
+fsac1a35331,0.752,3.7,6.2,used
+fsac1a35344,0.831,6.1,7.5,used
+fsac1a35350,0.85,11.8,12.3,used
+fsac1a35354,0.808,2.4,5.1,used
+fsac1a35362,0.653,2.7,7.2,used
+fsac1a35369,0.703,8.3,19.2,used
+fsac1a35383,0.792,11.5,12.5,used
+fsac1a35391,0.841,5.6,9.7,used
+fsac1a35397,0.703,7.4,8.2,used
+fsac1a35412,0.848,5.7,7.5,used
+fsac1a35416,0.737,6.1,11.9,used
+fsac1a35422,0.828,12.4,14.6,used
+fsac1a35438,0.833,29.5,31.1,cast
+fsac1a35439,0.826,34.8,27.9,cast
+fsac1a35441,0.839,17.9,16.2,used
+fsac1a35442,0.835,15.3,17.2,used
+fsac1a35455,0.841,5.5,9.2,same scene as a photo of the main study
+fsac1a35467,0.833,38.8,34.2,cast
+fsac1a35471,0.848,4.3,7.2,same scene as a photo of the main study
+fsac1a35472,0.849,3.4,7.0,used
+fsac1a35474,0.85,18.8,19.3,same scene as a photo of the main study

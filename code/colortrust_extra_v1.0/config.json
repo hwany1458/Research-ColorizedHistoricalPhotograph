@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "seed": 20270203,
+  "strength": {"ddc": 0.55, "cic": 0.55, "flux": 0.35},
+  "adaptive_ddc": {"edges": [0.01, 0.03, 0.08, 0.16, 0.30], "strength": [0.743, 0.645, 0.594, 0.541, 0.481, 0.322]},
+  "strength_source": "Lowest share of wrong pixels over the three films, both collections with equal weight: 480 Prokudin-Gorskii test photos and 500 FSA/OWI photos of the main study (64 x 64 maps, 2026-12-25). Not changed after that.",
+  "n_fsa_min": 120,
+  "n_modern": 10000,
+  "modern_sizes": [1000, 3000, 11000],
+  "bootstrap": 10000,
+  "flux_extra": {
+    "plain": "Colorize this black and white photograph with natural, realistic colors. Keep everything else unchanged.",
+    "muted": "Colorize this black and white photograph with muted, slightly desaturated natural colors. Keep everything else unchanged.",
+    "fsa1940": "Restore the original colors of this historical photograph from around 1940. Keep the composition and all details unchanged."
+  }
+}

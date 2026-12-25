@@ -1,0 +1,56 @@
+{
+ "prok": {
+  "area": 33,
+  "cast": 112,
+  "damage": 2,
+  "low colour": 1,
+  "registration": 95,
+  "used": 788
+ },
+ "scenes": {
+  "pilot_photos_compared": 303,
+  "same_scene_as_pilot": 3,
+  "same_scene_pairs": 6,
+  "pairs": [
+   [
+    "prokc20524",
+    "prokc20525"
+   ],
+   [
+    "prokc20251",
+    "prokc20253"
+   ],
+   [
+    "prokc20572",
+    "prokc20573"
+   ],
+   [
+    "prokc21189",
+    "prokc21190"
+   ],
+   [
+    "prokc21896",
+    "prokc21895"
+   ],
+   [
+    "prokc21482",
+    "prokc21549"
+   ]
+  ],
+  "blocks": 95
+ },
+ "prok_roles": {
+  "cal": 305,
+  "test": 480
+ },
+ "fsa": {
+  "cast": 21,
+  "low colour": 50,
+  "used": 509
+ },
+ "fsa_roles": {
+  "a": 250,
+  "b": 250
+ },
+ "coco": 2000
+}
